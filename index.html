@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101923" />
+    <meta name="description" content="Interactive Presentation 9 หน้า เรื่องสมเด็จพระนเรศวรมหาราช กษัตริย์นักรบผู้กอบกู้เอกราชแผ่นดินไทย" />
+    <title>สมเด็จพระนเรศวรมหาราช | Interactive Presentation</title>
+  </head>
+  <body>
+    <div class="presentation-shell">
+      <header class="topbar">
+        <div class="brand-lockup" aria-label="ห้องเรียนประวัติศาสตร์ไทย">
+          <div class="seal" aria-hidden="true"><span>น</span></div>
+          <div class="brand-copy"><span class="brand-title">ห้องเรียนประวัติศาสตร์ไทย</span><span class="brand-subtitle">AYUTTHAYA · ๑๕๙๐</span></div>
+        </div>
+        <div class="deck-meta"><span class="live-dot"></span><span>นำเสนอแบบโต้ตอบ</span><span class="meta-divider"></span><span id="slideCounter" aria-live="polite">1 / 9</span></div>
+      </header>
+      <div class="progress-track" aria-hidden="true"><div class="progress-fill" id="progressFill"></div></div>
+      <main id="slideStage" class="slide-stage" aria-live="polite" aria-atomic="true"></main>
+      <footer class="bottombar">
+        <div class="footer-note"><span class="keyboard-hint"><kbd>←</kbd><kbd>→</kbd></span><span>ใช้ปุ่มลูกศรเพื่อเปลี่ยนหน้า</span></div>
+        <div class="navigation-controls">
+          <button class="nav-button previous-button" id="previousButton" type="button" aria-label="ย้อนกลับหนึ่งหน้า"><span aria-hidden="true">←</span><span>ก่อนหน้า</span></button>
+          <button class="nav-button next-button" id="nextButton" type="button" aria-label="ไปหน้าถัดไป"><span>ถัดไป</span><span aria-hidden="true">→</span></button>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
